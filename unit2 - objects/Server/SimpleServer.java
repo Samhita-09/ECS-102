@@ -38,6 +38,7 @@ public class SimpleServer {
 
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
+        System.out.println("Server Started");
         try{
             SimpleServer server = new SimpleServer(9090);
             server.acceptClient();
