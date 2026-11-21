@@ -6,7 +6,7 @@ public class ReadFile {
     int[] days;
     public ReadFile(String fname) throws FileNotFoundException{
         students = new String[25];
-        days = new int[25]
+        days = new int[25];
         File f = new File(fname);
         Scanner input = new Scanner(f);
         int index = 0;
@@ -31,13 +31,13 @@ public class ReadFile {
         }
         return students[maxIndex];
     }
-}
 
-public static void main(String[] args) {
-    try {
-        ReadFile r = new ReadFile("names.txt");
-        System.out.println(r.youngest());
-    }
-    catch(IOException e) {
+    public static void main(String[] args) {
+        try {
+            ReadFile r = new ReadFile("names.txt");
+            System.out.println(r.youngest());
+        }
+        catch(IOException e) {
+        }
     }
 }
