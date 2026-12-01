@@ -68,6 +68,11 @@ public class PriceFeed
     }
 
     public static void main(String[] args) {
-        PriceFeed feed = ;
+        PriceFeed priceFeed = new PriceFeed("AAPL");
+        try {
+            System.out.println(priceFeed.fetchPrice());
+        }catch(Exception e){
+            System.out.println(e.getMessage());
+        }
     }
 }

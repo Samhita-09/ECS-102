@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "PriceFeed",
+            "request": "launch",
+            "mainClass": "PriceFeed",
+            "env": {
+                "API_KEY": "dbu6uchr01qv51jaka00dbu6uchr01qv51jaka0g"
+            }
+        }
+    ]
+}
