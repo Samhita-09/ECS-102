@@ -20,7 +20,15 @@ public class MarketMonitor {
     }
 
     public void processTick(double price) {
-        
+        if (totalTicks == 0) {
+            tickChange = 0;
+        }
+        else {
+            tickChange = price - currentPrice;
+        }
+        currentPrice = price;
+        totalTicks++;
+        // find minimum and maximum stock and total stock price, totalTicks
     }
 
     public String toString()
