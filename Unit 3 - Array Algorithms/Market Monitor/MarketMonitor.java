@@ -29,6 +29,18 @@ public class MarketMonitor {
         currentPrice = price;
         totalTicks++;
         // find minimum and maximum stock and total stock price, totalTicks
+        if (totalTicks == 1) {
+            highestPrice = price;
+            lowestPrice = price;
+        }
+        else {
+            if (tickChange > 0) {
+                highestPrice = price;
+            }
+            else {
+                lowestPrice = price;
+            }
+        }
     }
 
     public String toString()
