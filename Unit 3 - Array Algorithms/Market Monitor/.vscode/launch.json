@@ -9,6 +9,14 @@
             "env": {
                 "API_KEY": "dbu6uchr01qv51jaka00dbu6uchr01qv51jaka0g"
             }
+        },    {
+            "type": "java",
+            "name": "MarketRunner",
+            "request": "launch",
+            "mainClass": "MarketRunner",
+            "env": {
+                "API_KEY": "dbu6uchr01qv51jaka00dbu6uchr01qv51jaka0g"
+            }
         }
     ]
 }
