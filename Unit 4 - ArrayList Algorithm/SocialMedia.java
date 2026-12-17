@@ -48,5 +48,8 @@ public class SocialMedia {
 
         SocialMedia s2 = new SocialMedia("sample2.txt");
         System.out.println(s2.postsWithHashtag("#Marvel"));
+
+        // System.out.println(s1);
+        // System.out.println(s2);
     }
 }
